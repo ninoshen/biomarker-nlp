@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Never commit real patient data or workbooks derived from it.
+*.xlsx
+*.xls
+
+# Generated pipeline output, not source.
+patient_results.csv
+eval_report.md
+*_results.csv
+
+.DS_Store
